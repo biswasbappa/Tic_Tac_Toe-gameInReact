@@ -20,7 +20,6 @@ const TicTacToe = () => {
     const box7 = useRef(null);
     const box8 = useRef(null);
     const box9 = useRef(null);
-
     const box_array = [box1,box2,box3,box4,box5,box6,box7,box8,box9];
 
     const toggle = (e:any, num:any) =>{
