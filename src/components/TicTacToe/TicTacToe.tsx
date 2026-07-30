@@ -1,4 +1,4 @@
-import React, { useRef, useState } from 'react';
+import { useRef, useState } from 'react';
 import './TicTacToe.css';
 import circle_icon from '../../assets/circle.png';
 import cross_icon from '../../assets/cross.png';
@@ -9,17 +9,17 @@ const TicTacToe = () => {
 
     const [count, setCount] = useState<any>(0);
     const [lock, setLock] = useState<any>(false);
-    const titelRef = useRef(null);
+    const titelRef = useRef<any>(null);
 
-    const box1 = useRef(null);
-    const box2 = useRef(null);
-    const box3 = useRef(null);
-    const box4 = useRef(null);
-    const box5 = useRef(null);
-    const box6 = useRef(null);
-    const box7 = useRef(null);
-    const box8 = useRef(null);
-    const box9 = useRef(null);
+    const box1 = useRef<any>(null);
+    const box2 = useRef<any>(null);
+    const box3 = useRef<any>(null);
+    const box4 = useRef<any>(null);
+    const box5 = useRef<any>(null);
+    const box6 = useRef<any>(null);
+    const box7 = useRef<any>(null);
+    const box8 = useRef<any>(null);
+    const box9 = useRef<any>(null);
     const box_array = [box1,box2,box3,box4,box5,box6,box7,box8,box9];
 
     const toggle = (e:any, num:any) =>{
